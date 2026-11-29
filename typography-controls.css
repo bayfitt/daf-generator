@@ -1,0 +1,11 @@
+:root{--daf-hebrew:Noto;--daf-commentary:Noto}
+.type-stepper{display:inline-flex;align-items:center;gap:2px;vertical-align:middle;max-width:100%}
+.type-stepper button{min-width:30px;min-height:34px;line-height:1;padding:3px;font-weight:750;font-size:1.12em;cursor:pointer}
+.type-stepper .stepper-value{width:4.5em;min-width:0;text-align:center;padding-inline:4px;appearance:textfield}
+.stepper-value::-webkit-inner-spin-button,.stepper-value::-webkit-outer-spin-button{appearance:none;margin:0}
+.type-stepper :focus-visible,.font-choice select:focus-visible{outline:2px solid Highlight;outline-offset:2px}
+.daf-font-sample{display:inline-block;background:#fff8e6;color:#17120d;border:1px solid #ccab80;border-radius:4px;padding:5px 10px;line-height:1.65;font-size:1.5rem;font-family:var(--sample-font,var(--daf-hebrew)),serif;margin-inline:3px}
+@media (forced-colors:active){.daf-font-sample{color:CanvasText;background:Canvas;border-color:CanvasText}}
+
+.commentary-sample{--sample-font:var(--daf-commentary)}
+.font-choices{display:flex;gap:4px 22px;flex-wrap:wrap}.font-choice{display:flex;flex-wrap:wrap;align-items:center;min-width:0;gap:2px 4px}.font-choice label{max-width:100%}

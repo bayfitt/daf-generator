@@ -1,0 +1,9 @@
+{
+  "name": "daf-generator",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local Daf Generator layout and PDF demonstration",
+  "scripts": {"build": "python3 build.py", "start": "node pdf-server.cjs", "test": "node smoke.cjs"},
+  "engines": {"node": ">=20"},
+  "dependencies": {"playwright": "1.58.2"}
+}

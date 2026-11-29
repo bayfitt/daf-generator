@@ -1,0 +1,6 @@
+{
+ "available":["rashi","tos"],"anchors":[],"tosAnchors":[{"tos":0,"main":0,"off":0,"incipit":2}],
+ "main":{"head":"תלמוד בבלי","enName":"Berakhot","url":"https://www.sefaria.org/Berakhot.2a","parts":[{"text":"קורין את שמע בערבין? משעה שהכהנים נכנסים לאכול בתרומתן, עד סוף האשמורה הראשונה, דברי רבי אליעזר."},{"text":"וחכמים אומרים עד חצות. רבן גמליאל אומר עד שיעלה עמוד השחר."}]},
+ "rashi":{"head":"רש״י","enName":"Rashi","url":"https://www.sefaria.org/Rashi_on_Berakhot.2a","parts":[{"text":"מאימתי קורין את שמע בערבין. משעה שהכהנים נכנסין לאכול בתרומתן.","boldIndices":[0,1,2,3,4]}]},
+ "tos":{"head":"תוספות","enName":"Tosafos","url":"https://www.sefaria.org/Tosafot_on_Berakhot.2a","parts":[{"text":"מאימתי קורין וכו׳. פירש רש״י ואנן היכי קרינן מבעוד יום.","boldIndices":[0,1,2]}]}
+}
