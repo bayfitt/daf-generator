@@ -5,6 +5,12 @@ margins, Gemara and commentary fonts independently, text sizes, vowels, and
 optional facing English/transliteration. The demo anchors a Tosafos opening to
 the Gemara page and supports right-bound facing spreads.
 
+## Project status
+
+The Vilna-style demo is preserved as a local reference. It is not the active
+reader-format development target. This repository does not ship the separate
+three-column reader or its private Sefaria integration.
+
 ## Run locally
 
 Requires Python 3.10+ and Node.js 20+.
